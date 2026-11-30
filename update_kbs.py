@@ -128,43 +128,31 @@ async def main():
 
         updated = False
 
-        # --- UPDATE TV2.MY ---
+    # --- UPDATE TV2.MY ---
         if new_tv2_url:
-            tv2_pattern = r'#EXTINF:-1[^\n]*tvg-id="TV2\.my"[^\n]*\n(?:#EXTVLCOPT:[^\n]*\n)*(?:https?://[^\s]+)?'
             new_tv2_block = (
                 '#EXTINF:-1 group-title="Malaysia" tvg-id="TV2.my" tvg-name="TV2" tvg-logo="https://i.imgur.com/LGEdeyJ.png",102. TV2 (1080p)\n'
-                '#EXTVLCOPT:http-referrer=https://www.mana2.my/\n'
                 '#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)\n'
-                f'{new_tv2_url}'
+                '#EXTVLCOPT:http-referrer=https://www.mana2.my/\n'
+                f'{new_tv2_url}|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Referer=https://www.mana2.my/\n\n'
             )
-
-            if re.search(r'tvg-id="TV2\.my"', content, flags=re.IGNORECASE):
-                content = re.sub(tv2_pattern, new_tv2_block, content, count=1, flags=re.IGNORECASE)
-                print(f"[SUKSES] TV2.my BERJAYA dikemas kini ke 1080p -> {new_tv2_url}")
+            content, success = replace_channel_block(content, "TV2.my", new_tv2_block)
+            if success:
+                print(f"[SUKSES] TV2.my dikemas kini -> {new_tv2_url}")
                 updated = True
-            else:
-                print('[AMARAN] Tag tvg-id="TV2.my" tidak dijumpai dalam M3U.')
-        else:
-            print("[AMARAN] TV2 URL baharu tidak ditangkap dari mana2.my.")
 
         # --- UPDATE TVALHIJRAH.MY ---
         if new_alhijrah_url:
-            alhijrah_pattern = r'#EXTINF:-1[^\n]*tvg-id="TVAlhijrah\.my"[^\n]*\n(?:#EXTVLCOPT:[^\n]*\n)*(?:https?://[^\s]+)?'
             new_alhijrah_block = (
                 '#EXTINF:-1 group-title="Malaysia" tvg-id="TVAlhijrah.my" tvg-name="TV Alhijrah" tvg-logo="https://github.com/MIFNtechnology/siaranMy/raw/main/logo/TvAlhijrah.png",114. TV Alhijrah (1080p)\n'
-                '#EXTVLCOPT:http-referrer=https://www.mana2.my/\n'
                 '#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)\n'
-                f'{new_alhijrah_url}'
+                '#EXTVLCOPT:http-referrer=https://www.mana2.my/\n'
+                f'{new_alhijrah_url}|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Referer=https://www.mana2.my/\n\n'
             )
-
-            if re.search(r'tvg-id="TVAlhijrah\.my"', content, flags=re.IGNORECASE):
-                content = re.sub(alhijrah_pattern, new_alhijrah_block, content, count=1, flags=re.IGNORECASE)
-                print(f"[SUKSES] TVAlhijrah.my BERJAYA dikemas kini ke 1080p -> {new_alhijrah_url}")
+            content, success = replace_channel_block(content, "TVAlhijrah.my", new_alhijrah_block)
+            if success:
+                print(f"[SUKSES] TVAlhijrah.my dikemas kini -> {new_alhijrah_url}")
                 updated = True
-            else:
-                print('[AMARAN] Tag tvg-id="TVAlhijrah.my" tidak dijumpai dalam M3U.')
-        else:
-            print("[AMARAN] TV Alhijrah URL baharu tidak ditangkap dari mana2.my.")
 
         # --- UPDATE KBSWORLD.KR ---
         if new_kbs_url:
