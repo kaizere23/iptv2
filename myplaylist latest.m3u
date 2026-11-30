@@ -20,7 +20,7 @@ https://2bfd741e.b-cdn.net/streamer/6enj7a28wshMvNNzXzLrtmMDgVsnVpJC6cZGZf6g5yJt
 #EXTINF:-1 group-title="Malaysia" tvg-id="TVAlhijrah.my" tvg-name="TV Alhijrah" tvg-logo="https://github.com/MIFNtechnology/siaranMy/raw/main/logo/TvAlhijrah.png",114. TV Alhijrah (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.mana2.my/
-https://tzh911.qzz.io/play-smt.php?id=Alhijrah
+https://cuwf8jayq1.tenbytecdn.com/live/tvalhijrah/playlist.m3u8?md5=lV0RXYyP_I2Yz3_nhUxiHw&expires=1796082597|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)&Referer=https://www.mana2.my/
 
 #EXTINF:-1 group-title="Malaysia" tvg-id="TVS.my" tvg-name="TVS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/TVS_logo_%282024%29.png",122. TVS
 https://stream2.smg.my/live/tvsplus_360p878kbs/index.m3u8
