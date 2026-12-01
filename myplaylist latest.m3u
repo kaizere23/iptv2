@@ -86,8 +86,9 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
 # ==================== KOREA (EPG 390+) ====================
 #EXTINF:-1 group-title="Korea" tvg-id="KBSWorld.kr" tvg-name="KBS World" tvg-logo="https://i.imgur.com/kk2MdNC.png",392. KBS World
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.bosstv.top/
-https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjI1MzE4NX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=DftKxLkXNzem-c2Pf6UluKpJ34JxJYtnP5EEVaJLSR5u0kWVUP~DAgTq1o6-g7yM9zj5kuvA5haT-amiOd-y3GjITKJqIqeRGl6u4IKIaP1nSzxdckdG0p0tcr28-bbNiLfv3ebWG8a-GSZm1TX7ZrqTlv~z5uo77EYCnf5ut4lVIxD9VMF-lHdVTyp1X1EmRSwwDyMnwbvNQM~8jFi2cZVjNQ1l30TW0M4UsJVRTIO2vQULhVHCMr~YvkxMJZYoyykPqDrO4IVjLNt8evHp-08bh8MU5aGamwx39YrJ7ODuXQl13kHD019S1lR1tv-cJzxVQbbEZCJjGoOa45gjCQ__
+https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjI1OTU3M319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=iQ7urA~qij-8athH2BdqIvrlqe5rjD3HC7GjXVxLwPNs9B5EV5lRjYDLMezQV4NSbfto~oYJEYw~UjKV2ok2A3lamsFuGzC8-h~IJ51vGAAuNwPtlx6ZP7Xn8B2xoWKzuIXgtt7F51NJ3-bosD5aOmdSoOkWBOPUwtgaaJGMjDOdJ-h1mC4lrgEQ1-o-WG70uoLaiWfYjvFTFWqzROpQ2PV49BrLfm4HRFBTo3xfWUiFUL4uV-Q~tczZBP~EFYKZMZUEFZegxZ3t9~tlC1ESw7dVHm0RP8A6HI7yvISt13Lrlomn4EWlB8xYSmYbc4ic5mErk~2z7oKjbGWK5UDFDA__
 
 #EXTINF:-1 group-title="Korea" tvg-id="ArirangTV.kr" tvg-name="Arirang TV" tvg-logo="https://i.imgur.com/Asu5pE9.png",394. Arirang TV (720p)
 http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
@@ -129,8 +130,10 @@ https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/master.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="TVRIWorld.id" tvg-name="TVRI World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/TVRI_World_2021.svg/512px-TVRI_World_2021.svg.png",604. TVRI World
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 
-#EXTINF:-1 group-title="Indonesia" tvg-id="RCTI.id" tvg-name="RCTI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/RCTI_2015_logo.svg/512px-RCTI_2015_logo.svg.png",605. RCTI (720p) [Not 24/7]
-https://rcti-linier.rctiplus.id/rcti-sdi.m3u8?hdnts=exp=1789401761~hmac=9f3dee527b4a7f15b45ec3f73ce336085637de78c153d5d44f48766aba95a521
+#EXTINF:-1 group-title="Indonesia" tvg-id="RCTI.id" tvg-name="RCTI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/RCTI_2015_logo.svg/512px-RCTI_2015_logo.svg.png",605. RCTI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://linier-rcti.rctiplus.id/rcti-sdi-avc1_210000=10-mp4a_96000=1.m3u8?auth_key=1796097620-545420c3c2e3ba747580d4f586f7134e-0-61db1cd43f974800ec850f8db5e3fd01|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&Referer=https://www.rctiplus.com/
 
 #EXTINF:-1 group-title="Indonesia" tvg-id="MagnaChannel.id" tvg-name="Magna Channel" tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/MagnaChannel.png",606. Magna Channel (1080p) [Not 24/7]
 https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
