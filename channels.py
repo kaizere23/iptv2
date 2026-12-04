@@ -56,5 +56,17 @@ CHANNELS = [
         "locale": "id-ID",
         "timezone": "Asia/Jakarta",
     },
-
+    {
+            "name": "Al Quran Al Kareem TV",
+            "tvg_id": "AlQuranAlKareemTV.sa",
+            "url": "https://www.giniko.com/watch.php?id=327",
+            "referrer": "https://www.giniko.com/",
+            "extinf": '#EXTINF:-1 group-title="Middle East" tvg-id="AlQuranAlKareemTV.sa" tvg-name="Al Quran Al Kareem TV" tvg-logo="https://1.bp.blogspot.com/-G8AiREdNvYI/V4JSsE4HoZI/AAAAAAAAEBc/nN0nIrUiovcKjftgJqxvXgh3QM0P57kwgCLcB/s1600/al_quran_al_kareem_tv.png",701. Al Quran Al Kareem TV (1080p)',
+            "keywords": ["m3u8"],
+            "prefer_chunk": False,
+            "force_1080p": False,
+            "use_pipe": True,
+            "locale": "en-US",
+            "timezone": "Asia/Kuala_Lumpur",
+     },
 ]
