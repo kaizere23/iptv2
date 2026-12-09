@@ -92,7 +92,7 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 group-title="Korea" tvg-id="KBSWorld.kr" tvg-name="KBS World" tvg-logo="https://i.imgur.com/kk2MdNC.png",392. KBS World
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.bosstv.top/
-https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjkzODk4M319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=YYIdEHfmVG90oxYLveGSTHRnHMV5mJ~8EtCKSblVJBFLL1pX1frqfkUffIz7OwKkS6wcwJf5aCvzLrVx39v13XWjPOLsBvJwMIA6ZIZLm5woycX2X3SBSPeL9guTSdz4Gs6VVnZaYUx2oCa7qqAhiGdYJ~XCcQ8oILwuA1M7uJyD8pry8vJ4wKxwxb8klmWiW2qtyVw2Q8o8Os-xkWYun4Ftrl~zGOtgwN7jyfG6QP~1xS5miMlT0TEPLB1~cA9~BRTVl7CdWH~FOyZYkgxbHqUDKD2j2ShGyhouY8z19NGONlC1V0TAOCTwErqu3x8r-P1IvsEohGLj4e7PEs-azA__
+https://world.gscdn.kbs.co.kr/world-01/world-01_sd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly93b3JsZC5nc2Nkbi5rYnMuY28ua3Ivd29ybGQtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Njk3MDEyMn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=V4ZstgijLIiE80nHHttfWTv-FVjK5KFCVMSzjcggqGSf~wz0CYB8e4UIQsx9yJXdBW0MV8ziui1qa~VxpiTXc5cUR8x52IP4IAmgjAjYzCaLTKRqzQQu~IE0TvYuumkvmEklvWliI-kEUNss2~zllcLmh3Q36LYTX7PYBJliGQcSYhY0npiplqdn6FgpIE6adCFd3~Ip-om4Pev1r~U1nWECKJ9ZXjjGYZORHR2Xb~iZOu7ZT6lChoiCanpxYDO1aWiAGficlMCPts5i9xPHyYRZtqxQcblVxfqAALcwLEQJCEUi4ZrditqSDY~NymKS3PUT-Th0LlExNuul3yBEqw__
 
 #EXTINF:-1 group-title="Korea" tvg-id="ArirangTV.kr" tvg-name="Arirang TV" tvg-logo="https://i.imgur.com/Asu5pE9.png",394. Arirang TV (720p)
 http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
@@ -137,7 +137,7 @@ https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 #EXTINF:-1 group-title="Indonesia" tvg-id="RCTI.id" tvg-name="RCTI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/RCTI_2015_logo.svg/512px-RCTI_2015_logo.svg.png",605. RCTI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://linier-rcti.rctiplus.id/rcti-sdi-avc1_210000=10-mp4a_96000=1.m3u8?auth_key=1796777048-0f4000065f4c4e2f352b8aae6f78c336-0-a8306bbf5ebf2cd549b449cc3ca2c237|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&Referer=https://www.rctiplus.com/
+https://linier-rcti.rctiplus.id/rcti-sdi-avc1_210000=10-mp4a_96000=1.m3u8?auth_key=1796808177-36e94f55a6912649ede987ccee76ad81-0-4774dbf0538ad6c594c9b08b2b644991|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&Referer=https://www.rctiplus.com/
 
 #EXTINF:-1 group-title="Indonesia" tvg-id="MagnaChannel.id" tvg-name="Magna Channel" tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/MagnaChannel.png",606. Magna Channel (1080p) [Not 24/7]
 https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
@@ -158,7 +158,7 @@ https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
 #EXTINF:-1 group-title="Middle East" tvg-id="AlQuranAlKareemTV.sa" tvg-name="Al Quran Al Kareem TV" tvg-logo="https://1.bp.blogspot.com/-G8AiREdNvYI/V4JSsE4HoZI/AAAAAAAAEBc/nN0nIrUiovcKjftgJqxvXgh3QM0P57kwgCLcB/s1600/al_quran_al_kareem_tv.png",701. Al Quran Al Kareem TV (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.giniko.com/
-https://tgn.tulixcdn.com/trn03/gin-saudiquran/tracks-v1a1/mono.m3u8?nimblesessionid=2058662216&wmsAuthSign=c2VydmVyX3RpbWU9MTIvOC8yMDI2IDk6Mzk6NDAgUE0maGFzaF92YWx1ZT03RE51cEJIQ0hmdVJPVzQvUWd5Tyt3PT0mdmFsaWRtaW51dGVzPTE0NDUmc3RybV9sZW49MjA=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&Referer=https://www.giniko.com/
+https://tgn.tulixcdn.com/trn03/gin-saudiquran/tracks-v1a1/mono.m3u8?nimblesessionid=2059585939&wmsAuthSign=c2VydmVyX3RpbWU9MTIvOS8yMDI2IDY6MTg6MzEgQU0maGFzaF92YWx1ZT16TFFFclhGTk1OallqVENHcnEzUnpBPT0mdmFsaWRtaW51dGVzPTE0NDUmc3RybV9sZW49MjA=|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36&Referer=https://www.giniko.com/
 
 #EXTINF:-1 group-title="Middle East" tvg-id="MakkahTV.sa" tvg-name="Makkah TV" tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/MakkahTV.png",702. Makkah TV (576p)
 https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
